@@ -1,0 +1,60 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1613"/>
+      <stop offset="100%" stop-color="#070A0A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#7CFFC4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7CFFC4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bgGrad2)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <g stroke="#7CFFC4" stroke-width="1" fill="none" opacity="0.85">
+    <!-- shoulders wireframe -->
+    <path d="M120 1000 C 140 760, 300 660, 400 660 C 500 660, 660 760, 680 1000"/>
+    <!-- neck -->
+    <rect x="355" y="560" width="90" height="140" rx="20"/>
+    <!-- head -->
+    <ellipse cx="400" cy="420" rx="150" ry="185"/>
+    <!-- mesh grid across head -->
+    <g opacity="0.6">
+      <path d="M250 340 Q 400 300 550 340"/>
+      <path d="M245 420 Q 400 400 555 420"/>
+      <path d="M255 500 Q 400 540 545 500"/>
+      <path d="M400 240 L 400 600"/>
+      <path d="M320 250 L 320 590"/>
+      <path d="M480 250 L 480 590"/>
+    </g>
+    <!-- scan lines -->
+    <line x1="200" y1="250" x2="600" y2="250" opacity="0.3"/>
+    <line x1="180" y1="500" x2="620" y2="500" opacity="0.3"/>
+    <line x1="200" y1="620" x2="600" y2="620" opacity="0.3"/>
+  </g>
+
+  <!-- HUD corner brackets -->
+  <g stroke="#7CFFC4" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M60 60 L60 110 M60 60 L110 60"/>
+    <path d="M740 60 L740 110 M740 60 L690 60"/>
+    <path d="M60 940 L60 890 M60 940 L110 940"/>
+    <path d="M740 940 L740 890 M740 940 L690 940"/>
+  </g>
+
+  <!-- particles -->
+  <g fill="#7CFFC4">
+    <circle cx="230" cy="300" r="2.2" opacity="0.8"/>
+    <circle cx="580" cy="360" r="1.6" opacity="0.6"/>
+    <circle cx="260" cy="560" r="1.8" opacity="0.7"/>
+    <circle cx="540" cy="600" r="2" opacity="0.5"/>
+    <circle cx="400" cy="230" r="1.5" opacity="0.6"/>
+  </g>
+
+  <text x="400" y="130" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="4" fill="#7CFFC4" opacity="0.8">
+    IDENTITY SCAN — 98.4%
+  </text>
+  <text x="400" y="960" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="3" fill="#4CC79A">
+    PLACEHOLDER — REPLACE WITH PORTRAIT
+  </text>
+</svg>

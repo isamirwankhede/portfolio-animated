@@ -1,0 +1,26 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101319"/>
+      <stop offset="100%" stop-color="#0A0B0D"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A3F47"/>
+      <stop offset="100%" stop-color="#22252B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bgGrad)"/>
+
+  <!-- shoulders -->
+  <path d="M120 1000 C 140 760, 300 660, 400 660 C 500 660, 660 760, 680 1000 Z" fill="url(#skinGrad)"/>
+  <!-- neck -->
+  <rect x="355" y="560" width="90" height="140" rx="20" fill="url(#skinGrad)"/>
+  <!-- head -->
+  <ellipse cx="400" cy="420" rx="150" ry="185" fill="url(#skinGrad)"/>
+  <!-- hair -->
+  <path d="M250 380 C 240 260, 320 210, 400 210 C 480 210, 560 260, 550 380 C 540 320, 470 290, 400 290 C 330 290, 260 320, 250 380 Z" fill="#181A1F"/>
+
+  <text x="400" y="960" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="3" fill="#5B6069">
+    PLACEHOLDER — REPLACE WITH PORTRAIT
+  </text>
+</svg>
