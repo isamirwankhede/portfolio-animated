@@ -19,7 +19,7 @@ export default function Education() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap gap-10 border-t border-line pt-8">
+        {/* <div className="mt-10 flex flex-wrap gap-10 border-t border-line pt-8">
           {education.prior.map((p) => (
             <div key={p.label}>
               <p className="font-mono text-[11px] uppercase tracking-widest2 text-ink-faint">
@@ -28,7 +28,7 @@ export default function Education() {
               <p className="mt-1 font-display text-xl text-ink">{p.value}</p>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );
