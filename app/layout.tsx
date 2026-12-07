@@ -1,4 +1,6 @@
+
 import type { Metadata } from 'next';
+
 import {
   Space_Grotesk,
   Inter,
@@ -34,14 +36,13 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 });
 
-// Current live website
-// Update this when you purchase a custom domain.
+// Production website URL
 const siteUrl = 'https://samirwankhedecode.vercel.app';
 
 const siteTitle = `${person.name} | ${person.role}`;
 
 const siteDescription =
-  'Explore the portfolio of Samir Wankhede, a developer from India passionate about frontend development, React, JavaScript, MERN stack, modern web technologies, and creative digital experiences.';
+  'Explore the portfolio of Samir Wankhede, an IT engineering student and developer from India passionate about frontend development, React, JavaScript, modern web technologies, and creative digital experiences.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -64,19 +65,16 @@ export const metadata: Metadata = {
     'Frontend Developer',
     'Frontend Developer India',
     'Frontend Developer Pune',
-    'MERN Stack Developer',
-    'MERN Stack Developer India',
     'React Developer',
     'React.js Developer',
     'Next.js Developer',
     'JavaScript Developer',
-    'Full Stack Web Developer',
+    'Web Developer India',
     'Web Development Portfolio',
     'HTML CSS JavaScript',
     'C++ Developer',
     'Software Developer India',
     'Creative Developer',
-    'Web Designer and Developer',
   ],
 
   authors: [
@@ -100,7 +98,6 @@ export const metadata: Metadata = {
     siteName: `${person.name} Portfolio`,
     title: siteTitle,
     description: siteDescription,
-    // Existing images are intentionally untouched.
   },
 
   twitter: {
@@ -108,7 +105,6 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: siteDescription,
     creator: '@isamirwankhede',
-    // Existing image configuration is intentionally untouched.
   },
 
   robots: {
@@ -126,26 +122,18 @@ export const metadata: Metadata = {
   category: 'technology',
 };
 
-// Structured data for search engines
+// Person structured data
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': `${siteUrl}/#person`,
 
   name: person.name,
   url: siteUrl,
   jobTitle: person.role,
   description: siteDescription,
 
-  email: person.email
-    ? `mailto:${person.email}`
-    : undefined,
-
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Pune',
-    addressRegion: 'Maharashtra',
-    addressCountry: 'IN',
-  },
+  ...(person.email ? { email: person.email } : {}),
 
   sameAs: [
     person.github,
@@ -159,6 +147,11 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const jsonLd = JSON.stringify(structuredData).replace(
+    /</g,
+    '\\u003c'
+  );
+
   return (
     <html
       lang="en"
@@ -168,7 +161,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(structuredData),
+            __html: jsonLd,
           }}
         />
       </head>
